@@ -6,6 +6,7 @@
 * Model::delete()
 * test Model::delete()
 * Model relations
+* Model enum set/get methods
 * test Model relations
 * Command : generate:model
 * create a global configuration Schema
