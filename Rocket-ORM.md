@@ -1,7 +1,6 @@
 ## Roadmap
 
 * test Model::insert()
-* Model::update()
 * test Model::update()
 * Model::delete()
 * test Model::delete()
