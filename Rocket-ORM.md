@@ -13,3 +13,4 @@
 * create a global configuration Schema
  * the default connection should exists
 * mass insert/update
+* Create twig blocks for generators
