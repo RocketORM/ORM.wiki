@@ -1,5 +1,3 @@
-# Rocket ORM
-
 ## Roadmap
 
 * test Model::insert()
