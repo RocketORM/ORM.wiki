@@ -11,4 +11,5 @@
 * test Model relations
 * Command : generate:model
 * create a global configuration Schema
+ * the default connection should exists
 * mass insert/update
