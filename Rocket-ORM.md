@@ -2,7 +2,6 @@
 
 * test Model::insert()
 * test Model::update()
-* Model::delete()
 * test Model::delete()
 * Model relations
 * Model enum set/get methods
