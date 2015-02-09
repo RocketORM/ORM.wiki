@@ -11,4 +11,3 @@
 * mass insert/update
 * Create twig blocks for generators
 * Check the connection mode (write/read) and the implementation in core/config
-* is/get/has methods name
