@@ -4,7 +4,6 @@
 * test Model::update()
 * test Model::delete()
 * Model relations
-* Model boolean set/get methods
 * test Model relations
 * Command : generate:model
 * create a global configuration Schema
