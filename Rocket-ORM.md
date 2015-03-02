@@ -13,6 +13,7 @@
 * Query::select()
 * Query::select() should avoid hydration because of custom select
 * test Query::select()
+* ~90% code coverage
 
 1.1 :
 * Query::createSqlQuery() -> custom Hydrator
