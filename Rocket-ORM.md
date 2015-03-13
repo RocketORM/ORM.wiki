@@ -17,3 +17,4 @@
 
 1.1 :
 * Query::createSqlQuery() -> custom Hydrator
+* Cascading save for relation, only on demand (may loss performance)
