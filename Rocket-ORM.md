@@ -10,6 +10,7 @@
 * Check the connection mode (write/read) and the implementation in core/config
 * improve the base query
 * model enum constants
+* Query custom join condition
 * Query::select()
 * Query::select() should avoid hydration because of custom select
 * test Query::select()
