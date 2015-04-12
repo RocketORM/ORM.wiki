@@ -17,6 +17,7 @@
 * ~90% code coverage
 * refacto SchemaTransformer
 * refecto Generator
+* global configuration cache
 
 1.1 :
 * Query::createSqlQuery() -> custom Hydrator
