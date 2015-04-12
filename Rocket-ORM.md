@@ -1,7 +1,7 @@
 ## TODO
 
-* Model relations
-* test Model relations
+* :white_check_mark: Model relations
+* :white_check_mark: test Model relations
 * Command : generate:model
 * create a global configuration Schema
  * the default connection should exists
